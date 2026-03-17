@@ -282,8 +282,8 @@ html,body{height:100%;font-family:'Jost',sans-serif;background:var(--bg);color:v
 
     <div style="background:#F0EDE8;padding:0 0 2px">
     <div class="welcome-card">
-      <div class="wc-title" id="wc-title">Benvenuto! 👋</div>
-      <div class="wc-text" id="wc-text">Benvenuti nella vostra casa a Roma! 🌟 Siamo Andrea e Serena, siamo felici di avervi qui e speriamo che il vostro soggiorno sia confortevole, rilassante e pieno di scoperte indimenticabili. Questa guida è stata pensata per aiutarvi a conoscere la casa, i servizi disponibili e i migliori consigli locali. Se avete domande non esitate a contattarci! 🏛🍝</div>
+      <div class="wc-title" id="wc-title">Benvenuti! 👋</div>
+      <div class="wc-text" id="wc-text">Benvenuti nella vostra casa a Roma! ☀️<br><br>Siamo Andrea e Serena e siamo felici di avervi qui. Speriamo che il vostro soggiorno sia confortevole, rilassante e ricco di scoperte indimenticabili.<br><br>Questa guida è stata pensata per aiutarvi a conoscere la casa e per offrirvi i migliori consigli del posto. Se avete domande, non esitate a contattarci! 🏛🍝</div>
       <div class="wc-author">★ &nbsp;Andrea &amp; Serena</div>
     </div>
 
@@ -396,7 +396,7 @@ html,body{height:100%;font-family:'Jost',sans-serif;background:var(--bg);color:v
       <div class="space-card">
         <div class="sc-header"><span class="sc-ico">🍳</span><div class="sc-name" id="sp2-name">Cucina</div></div>
         <p class="sc-desc" id="sp2-desc">Completamente attrezzata. <strong>Cialde caffè</strong> incluse.</p>
-        <div class="tags"><span class="tag">Forno</span><span class="tag">Microonde</span><span class="tag">Lavastoviglie</span><span class="tag" id="tag-coffee">Macchinetta caffè</span></div>
+        <div class="tags"><span class="tag">Forno</span><span class="tag">Microonde</span><span class="tag" id="tag-dw" style="display:none">Lavastoviglie</span><span class="tag" id="tag-coffee">Macchinetta caffè</span></div>
       </div>
       <div class="space-card">
         <div class="sc-header"><span class="sc-ico">🚿</span><div class="sc-name" id="sp3-name">Bagno</div></div>
@@ -406,7 +406,7 @@ html,body{height:100%;font-family:'Jost',sans-serif;background:var(--bg);color:v
 
       <div class="t-card">
         <div class="t-card-label" id="lbl-extras">Servizi Extra</div>
-        <div class="svc-row"><span class="svc-ico">🧺</span><div><div class="svc-title" id="svc1t">Cambio Biancheria</div><div class="svc-desc" id="svc1d">Disponibile su richiesta durante il soggiorno.</div></div></div>
+        <div class="svc-row"><span class="svc-ico">🧺</span><div><div class="svc-title" id="svc1t">Cambio Biancheria</div><div class="svc-desc" id="svc1d">Disponibile su richiesta <strong>a pagamento</strong>.</div></div></div>
         <div class="svc-row"><span class="svc-ico">🧹</span><div><div class="svc-title" id="svc2t">Pulizie Aggiuntive</div><div class="svc-desc" id="svc2d">A pagamento — contattaci per info e prezzi.</div></div></div>
         <div class="svc-row"><span class="svc-ico">🚗</span><div><div class="svc-title" id="svc3t">Transfer Aeroporto</div><div class="svc-desc" id="svc3d">Su richiesta. Contattaci su WhatsApp o Airbnb.</div></div></div>
         <div class="svc-row"><span class="svc-ico">☕</span><div><div class="svc-title" id="svc4t">Colazione</div><div class="svc-desc" id="svc4d">Disponibile su richiesta — contattaci per organizzarla.</div></div></div>
@@ -478,7 +478,7 @@ html,body{height:100%;font-family:'Jost',sans-serif;background:var(--bg);color:v
         <div class="resto-body">
           <div class="resto-name">Ai Balestrari a Porta Pia</div>
           <div class="resto-type" id="rt1">Trattoria · Vicino a casa</div>
-          <p class="resto-desc" id="rd1">Ottimo per provare la cucina tipica romana: <strong>carbonara, amatriciana e supplì</strong>.</p>
+          <p class="resto-desc" id="rd1">Ottimo per provare la cucina tipica romana: <strong>carbonara, amatriciana e supplì</strong>. È consigliata la prenotazione.</p>
           <div class="resto-footer"><div class="tags"><span class="tag">€€</span><span class="tag" id="rtag1">Vicino</span></div><a href="https://maps.google.com/?q=Ai+Balestrari+Roma+Porta+Pia" target="_blank" class="guide-btn"><span class="guide-me">Guide me here</span> →</a></div>
         </div>
       </div>
@@ -487,7 +487,7 @@ html,body{height:100%;font-family:'Jost',sans-serif;background:var(--bg);color:v
         <div class="resto-body">
           <div class="resto-name">Da Vittorio</div>
           <div class="resto-type" id="rt2">Cucina tipica romana</div>
-          <p class="resto-desc" id="rd2">Nel cuore di Trastevere, uno dei quartieri più caratteristici di Roma. Cucina tradizionale autentica.</p>
+          <p class="resto-desc" id="rd2">Nel cuore di Trastevere, uno dei quartieri più caratteristici di Roma. Cucina tradizionale autentica. È consigliata la prenotazione.</p>
           <div class="resto-footer"><div class="tags"><span class="tag">€€</span><span class="tag">Trastevere</span></div><a href="https://maps.google.com/?q=Da+Vittorio+Trastevere+Roma" target="_blank" class="guide-btn"><span class="guide-me">Guide me here</span> →</a></div>
         </div>
       </div>
@@ -496,11 +496,20 @@ html,body{height:100%;font-family:'Jost',sans-serif;background:var(--bg);color:v
         <div class="resto-body">
           <div class="resto-name">Ivo a Trastevere</div>
           <div class="resto-type" id="rt3">Pizza · Cucina romana</div>
-          <p class="resto-desc" id="rd3">Storica pizzeria di Trastevere, animata e autentica. Ottima pizza romana.</p>
+          <p class="resto-desc" id="rd3">Storica pizzeria di Trastevere, animata e autentica. Ottima pizza romana. È consigliata la prenotazione.</p>
           <div class="resto-footer"><div class="tags"><span class="tag">€</span><span class="tag">Trastevere</span></div><a href="https://maps.google.com/?q=Ivo+a+Trastevere+Roma" target="_blank" class="guide-btn"><span class="guide-me">Guide me here</span> →</a></div>
         </div>
       </div>
       <div class="resto-card">
+        <div class="resto-top" style="background:linear-gradient(135deg,#2a1520,#150a10)">🍷<span class="resto-type-badge">Cucina romana</span></div>
+        <div class="resto-body">
+          <div class="resto-name">Da Mario</div>
+          <div class="resto-type" id="rt5">Cucina tradizionale romana</div>
+          <p class="resto-desc" id="rd5">Cucina tradizionale romana autentica. È consigliata la prenotazione.</p>
+          <div class="resto-footer"><div class="tags"><span class="tag">€€</span><span class="tag" id="rtag5">Romano</span></div><a href="https://maps.app.goo.gl/Y6J3FrvHNeev1YeH7" target="_blank" class="guide-btn"><span class="guide-me">Guide me here</span> →</a></div>
+        </div>
+      </div>
+            <div class="resto-card">
         <div class="resto-top" style="background:linear-gradient(135deg,#2a2010,#151008)">☕<span class="resto-type-badge" id="rt4badge">Bar · Colazione</span></div>
         <div class="resto-body">
           <div class="resto-name">Why Not Café</div>
@@ -526,8 +535,8 @@ html,body{height:100%;font-family:'Jost',sans-serif;background:var(--bg);color:v
       <!-- Aeroporto -->
       <div class="move-card"><div class="move-ico">✈️</div><div><div class="move-title" id="mv0t">Dall'Aeroporto di Fiumicino</div><div class="move-desc" id="mv0d">All'uscita dell'aeroporto trovi i <strong>taxi ufficiali bianchi</strong>. Tariffa fissa ~<strong>50–60€</strong> per il centro di Roma, destinazione Via Messina 25.<br><br><strong>🚆 Leonardo Express</strong> — Treno diretto per Roma Termini.<br>Durata ~<strong>32 min</strong> · Ogni 15 min · Costo <strong>14€</strong> a persona.</div></div></div>
       <!-- Termini -->
-      <div class="move-card"><div class="move-ico">🚉</div><div><div class="move-title" id="mv00t">Da Roma Termini</div><div class="move-desc" id="mv00d">Dalla stazione Termini puoi prendere un <strong>autobus urbano</strong> fino a Porta Pia.<br><br>Possibili linee:<br>🚌 Bus <strong>90</strong> · Bus <strong>66</strong> · Bus <strong>82</strong></div></div></div>
-      <div class="move-card"><div class="move-ico">🚇</div><div><div class="move-title" id="mv1t">Metro</div><div class="move-desc" id="mv1d">Fermata più vicina: <strong>Castro Pretorio</strong> (Linea B). Raggiunge il Colosseo e fa cambio per Linea A a Termini.</div></div></div>
+      <div class="move-card"><div class="move-ico">🚉</div><div><div class="move-title" id="mv00t">Da Roma Termini</div><div class="move-desc" id="mv00d">Dalla stazione Termini puoi prendere un <strong>autobus urbano</strong> fino a Porta Pia.<br><br>Possibili linee:<br>🚌 Bus <strong>90</strong> · Bus <strong>66</strong> · Bus <strong>82</strong><br><br>🚶 A piedi ~<strong>20 minuti</strong></div></div></div>
+      <div class="move-card"><div class="move-ico">🚇</div><div><div class="move-title" id="mv1t">Metro</div><div class="move-desc" id="mv1d">Fermata più vicina: <strong>Castro Pretorio</strong> (Linea B) a <strong>800 metri</strong> da casa.</div></div></div>
       <!-- Bus -->
       <div class="move-card"><div class="move-ico">🚌</div><div><div class="move-title" id="mv2t">Bus da Porta Pia</div><div class="move-desc" id="mv2d">Porta Pia si trova a <strong>4 minuti a piedi</strong> da casa. Da lì partono le linee: <strong>60, 62, 82, 85, 90, 492</strong> verso il centro e Trastevere.</div></div></div>
       <!-- Biglietti -->
@@ -585,7 +594,7 @@ const APTS = {
 
 const T = {
   it:{
-    'wc-title':'Benvenuto! 👋','exp-title':'Esplora la guida','exp-sub':'Tutto quello che ti serve in un tap',
+    'wc-title':'Benvenuti! 👋','exp-title':'Esplora la guida','exp-sub':'Tutto quello che ti serve in un tap',
     'nav-soggiorno':'Il tuo soggiorno','nav-soggiorno-sub':'Check-in, WiFi, regole e spazi',
     'nav-luoghi':'Luoghi da vedere','nav-luoghi-sub':'Colosseo, Fontana di Trevi e altro',
     'nav-mangiare':'Dove mangiare','nav-mangiare-sub':'Ristoranti e bar consigliati',
@@ -604,7 +613,7 @@ const T = {
     'r5t':'Raccolta Rifiuti','r5d':'Unico secchio nell\'appartamento. Bidoni in strada.',
     'sp1-name':'Camera da Letto','sp2-name':'Cucina','sp2-desc':'Completamente attrezzata. <strong>Cialde caffè</strong> incluse.','sp3-name':'Bagno','sp3-desc':'Doccia, asciugacapelli disponibile.',
     'tag-ac':'Aria condizionata','tag-heat':'Riscaldamento','tag-tv':'Smart TV','tag-safe':'Cassaforte','tag-coffee':'Macchinetta caffè','tag-shower':'Doccia','tag-hairdryer':'Asciugacapelli','tag-iron':'Ferro da stiro','tag-wash':'Lavatrice',
-    'lbl-extras':'Servizi Extra','svc1t':'Cambio Biancheria','svc1d':'Disponibile su richiesta.','svc2t':'Pulizie Aggiuntive','svc2d':'A pagamento — contattaci per info.','svc3t':'Transfer Aeroporto','svc3d':'Su richiesta via WhatsApp o Airbnb.','svc4t':'Colazione','svc4d':'Disponibile su richiesta.',
+    'lbl-extras':'Servizi Extra','svc1t':'Cambio Biancheria','svc1d':'Disponibile su richiesta <strong>a pagamento</strong>.','svc2t':'Pulizie Aggiuntive','svc2d':'A pagamento — contattaci per info.','svc3t':'Transfer Aeroporto','svc3d':'Su richiesta via WhatsApp o Airbnb.','svc4t':'Colazione','svc4d':'Disponibile su richiesta.',
     'ph-luoghi-eye':'Esplora Roma','ph-luoghi-title':'Luoghi',
     'pl1-desc':'L\'anfiteatro più famoso al mondo. Simbolo di Roma, perfetto per gli amanti della storia.','pl1-how':'🚇 Metro Linea B — fermata <strong>Castro Pretorio</strong> → scendi a <strong>Colosseo</strong>. Biglietto ~€1,50.',
     'pl2-desc':'Iconica fontana barocca. Lancia la monetina per il ritorno a Roma!','pl2-how':'🚇 Metro A da Repubblica → <strong>Barberini</strong> → 8 min a piedi. Totale ~20 min.<br>🚶 A piedi ~<strong>28 minuti</strong><br>🚌 Bus <strong>60</strong> o <strong>62</strong>',
@@ -612,20 +621,20 @@ const T = {
     'pl4-desc':'Tempio romano trasformato in chiesa, famoso per la cupola con oculo.','pl4-how':'🚌 Bus <strong>40</strong> o <strong>64</strong> → Piazza Venezia → 5 min a piedi. ~25 min.<br>🚶 A piedi ~<strong>37 minuti</strong><br>🚌 Bus <strong>60</strong>, <strong>492</strong> o <strong>62</strong>',
     'pl5-desc':'Parco panoramico con vista su Colosseo e cupola di San Pietro. Accesso libero.','pl5-how':'🚇 Metro B → <strong>Circo Massimo</strong> → 12 min a piedi. 💡 Dal Buco della Serratura si vede la Cupola di San Pietro!','pl6-desc':'Famosa piazza con la scalinata di Trinità dei Monti, uno dei luoghi più iconici e fotografati di Roma.','pl6-how':'🚶 A piedi ~<strong>29 minuti</strong><br>🚌 Bus <strong>62</strong>, <strong>492</strong> o <strong>63</strong>',
     'ph-man-eye':'Consigli degli host','ph-man-title':'Mangiare',
-    'rt1':'Trattoria · Vicino a casa','rd1':'Ottimo per provare la cucina tipica romana: <strong>carbonara, amatriciana e supplì</strong>.','rtag1':'Vicino',
-    'rt2':'Cucina tipica romana','rd2':'Nel cuore di Trastevere. Cucina tradizionale autentica.',
-    'rt3':'Pizza · Cucina romana','rd3':'Storica pizzeria di Trastevere. Ottima pizza romana.',
+    'rt1':'Trattoria · Vicino a casa','rd1':'Ottimo per provare la cucina tipica romana: <strong>carbonara, amatriciana e supplì</strong>. È consigliata la prenotazione.','rtag1':'Vicino',
+    'rt2':'Cucina tipica romana','rd2':'Nel cuore di Trastevere. Cucina tradizionale autentica. È consigliata la prenotazione.',
+    'rt3':'Pizza · Cucina romana','rt5':'Cucina tradizionale romana','rd5':'Cucina tradizionale romana autentica. È consigliata la prenotazione.','rtag5':'Romano','rd3':'Storica pizzeria di Trastevere. Ottima pizza romana. È consigliata la prenotazione.',
     'rt4':'Bar · Colazione','rt4badge':'Bar · Colazione','rd4':'Perfetto per cappuccino, cornetto e caffè.','rtag4':'Colazione',
     'lbl-super':'🛒 Supermercato','txt-super':'Ben fornito in <strong>Piazza Alessandria</strong> — vicinissimo a casa!',
     'ph-mov-eye':'Trasporti & Emergenze','ph-mov-title':'Muoversi',
-    'mv0t':'Dall\'Aeroporto di Fiumicino','mv0d':'All\'uscita dell\'aeroporto trovi i <strong>taxi ufficiali bianchi</strong>. Tariffa fissa ~<strong>50–60€</strong> per il centro di Roma, destinazione Via Messina 25.<br><br><strong>🚆 Leonardo Express</strong> — Treno diretto per Roma Termini.<br>Durata ~<strong>32 min</strong> · Ogni 15 min · Costo <strong>14€</strong> a persona.','mv00t':'Da Roma Termini','mv00d':'Dalla stazione Termini puoi prendere un <strong>autobus urbano</strong> fino a Porta Pia.<br><br>Possibili linee:<br>🚌 Bus <strong>90</strong> · Bus <strong>66</strong> · Bus <strong>82</strong>','mv1t':'Metro','mv1d':'Fermata più vicina: <strong>Castro Pretorio</strong> (Linea B). Raggiunge il Colosseo e fa cambio per Linea A a Termini.','mv2t':'Bus da Porta Pia','mv2d':'Porta Pia a <strong>4 min a piedi</strong> da casa. Linee: <strong>60, 62, 82, 85, 90, 492</strong> verso centro e Trastevere.','mv3t':'Biglietti','mv3d':'Biglietto singolo <strong>~€1,50</strong>, valido 100 min su metro e bus. In edicole o tabacchi.','mv4t':'Taxi & App','mv4d':'Taxi Roma: <strong>06 5551</strong><br>App: <strong>itTaxi</strong> o <strong>FREE NOW</strong>.',
+    'mv0t':'Dall\'Aeroporto di Fiumicino','mv0d':'All\'uscita dell\'aeroporto trovi i <strong>taxi ufficiali bianchi</strong>. Tariffa fissa ~<strong>50–60€</strong> per il centro di Roma, destinazione Via Messina 25.<br><br><strong>🚆 Leonardo Express</strong> — Treno diretto per Roma Termini.<br>Durata ~<strong>32 min</strong> · Ogni 15 min · Costo <strong>14€</strong> a persona.','mv00t':'Da Roma Termini','mv00d':'Dalla stazione Termini puoi prendere un <strong>autobus urbano</strong> fino a Porta Pia.<br><br>Possibili linee:<br>🚌 Bus <strong>90</strong> · Bus <strong>66</strong> · Bus <strong>82</strong><br><br>🚶 A piedi ~<strong>20 minuti</strong>','mv1t':'Metro','mv1d':'Fermata più vicina: <strong>Castro Pretorio</strong> (Linea B) a <strong>800 metri</strong> da casa.','mv2t':'Bus da Porta Pia','mv2d':'Porta Pia a <strong>4 min a piedi</strong> da casa. Linee: <strong>60, 62, 82, 85, 90, 492</strong> verso centro e Trastevere.','mv3t':'Biglietti','mv3d':'Biglietto singolo <strong>~€1,50</strong>, valido 100 min su metro e bus. In edicole o tabacchi.','mv4t':'Taxi & App','mv4d':'Taxi Roma: <strong>06 5551</strong><br>App: <strong>itTaxi</strong> o <strong>FREE NOW</strong>.',
     'lbl-sos':'🆘 Emergenze','sos1n':'Pronto Soccorso','sos1d':'Policlinico Umberto I — il più vicino','sos2n':'Carabinieri','sos2d':'Forze dell\'ordine — emergenze','sos3n':'Vigili del Fuoco','sos3d':'Incendi, allagamenti, emergenze',
     'cb2-lbl':'Secondo contatto','cb2-btn':'Chiama','cb2-name':'Serena','cb3-lbl':'I tuoi host','cb3-btn':'Chiama',
     'lbl-checkout':'👋 Check-out','st1t':'Bagagli','st1d':'Controlla armadi, bagno, balcone e cucina prima di uscire.','st2t':'Rifiuti','st2d':'Porta i rifiuti nei bidoni in strada prima di partire.','st3t':'Finestre e luci','st3d':'Chiudi finestre, spegni luci e aria condizionata.','st4t':'Chiavi','st4d':'Le istruzioni ti verranno inviate via <strong>WhatsApp o Airbnb</strong>.',
     'bye-title':'Buon soggiorno a Roma!','bye-text':'Speriamo che il vostro soggiorno sia pieno di scoperte indimenticabili.<br>— Andrea & Serena ❤️',
     'nav-lbl-home':'Home','nav-lbl-sog':'Soggiorno','nav-lbl-luo':'Luoghi','nav-lbl-man':'Mangiare','nav-lbl-mov':'Muoversi',
     's-checkin-lbl':'Check-in','s-checkout-lbl':'Check-out','s-maps-lbl':'Naviga',
-    'wc-text':'Benvenuti nella vostra casa a Roma! 🌟 Siamo Andrea e Serena, siamo felici di avervi qui e speriamo che il vostro soggiorno sia confortevole, rilassante e pieno di scoperte indimenticabili. Questa guida è stata pensata per aiutarvi a conoscere la casa e i migliori consigli locali. Se avete domande non esitate a contattarci! 🏛🍝'
+    'wc-text':'Benvenuti nella vostra casa a Roma! ☀️<br><br>Siamo Andrea e Serena e siamo felici di avervi qui. Speriamo che il vostro soggiorno sia confortevole, rilassante e ricco di scoperte indimenticabili.<br><br>Questa guida è stata pensata per aiutarvi a conoscere la casa e per offrirvi i migliori consigli del posto. Se avete domande, non esitate a contattarci! 🏛🍝'
   },
   en:{
     'wc-title':'Welcome! 👋','exp-title':'Explore the guide','exp-sub':'Everything you need in one tap',
@@ -647,7 +656,7 @@ const T = {
     'r5t':'Waste Disposal','r5d':'Single bin in the apartment. Large bins available on the street.',
     'sp1-name':'Bedroom','sp2-name':'Kitchen','sp2-desc':'Fully equipped. <strong>Coffee pods</strong> included.','sp3-name':'Bathroom','sp3-desc':'Shower, hairdryer available.',
     'tag-ac':'Air conditioning','tag-heat':'Heating','tag-tv':'Smart TV','tag-safe':'Safe','tag-coffee':'Coffee machine','tag-shower':'Shower','tag-hairdryer':'Hairdryer','tag-iron':'Iron','tag-wash':'Washing machine',
-    'lbl-extras':'Extra Services','svc1t':'Linen Change','svc1d':'Available on request during your stay.','svc2t':'Extra Cleaning','svc2d':'Paid service — contact us for info.','svc3t':'Airport Transfer','svc3d':'On request via WhatsApp or Airbnb.','svc4t':'Breakfast','svc4d':'Available on request — contact us to arrange.',
+    'lbl-extras':'Extra Services','svc1t':'Linen Change','svc1d':'Available on request — <strong>extra charge applies</strong>.','svc2t':'Extra Cleaning','svc2d':'Paid service — contact us for info.','svc3t':'Airport Transfer','svc3d':'On request via WhatsApp or Airbnb.','svc4t':'Breakfast','svc4d':'Available on request — contact us to arrange.',
     'ph-luoghi-eye':'Explore Rome','ph-luoghi-title':'Places',
     'pl1-desc':'The most famous amphitheatre in the world. Symbol of Rome, perfect for history lovers.','pl1-how':'🚇 Metro Line B — nearest stop: <strong>Castro Pretorio</strong> → get off at <strong>Colosseo</strong>. Ticket ~€1.50.',
     'pl2-desc':'Iconic baroque fountain. Toss a coin to ensure your return to Rome!','pl2-how':'🚇 Metro A from Repubblica → <strong>Barberini</strong> → 8 min walk. Total ~20 min.<br>🚶 On foot ~<strong>28 minutes</strong><br>🚌 Bus <strong>60</strong> or <strong>62</strong>',
@@ -655,20 +664,20 @@ const T = {
     'pl4-desc':'Roman temple turned church, famous for its dome with oculus.','pl4-how':'🚌 Bus <strong>40</strong> or <strong>64</strong> → Piazza Venezia → 5 min walk. ~25 min.<br>🚶 On foot ~<strong>37 minutes</strong><br>🚌 Bus <strong>60</strong>, <strong>492</strong> or <strong>62</strong>',
     'pl5-desc':'Panoramic park on the Aventine Hill with spectacular views of the Colosseum and St. Peter\'s dome. Free admission.','pl5-how':'🚇 Metro B → <strong>Circo Massimo</strong> → 12 min walk. 💡 From the Keyhole in Piazza dei Cavalieri di Malta you can see St. Peter\'s dome perfectly framed!','pl6-desc':'Famous square with the Trinità dei Monti staircase, one of the most iconic and photographed spots in Rome.','pl6-how':'🚶 On foot ~<strong>29 minutes</strong><br>🚌 Bus <strong>62</strong>, <strong>492</strong> or <strong>63</strong>',
     'ph-man-eye':'Host recommendations','ph-man-title':'Where to eat',
-    'rt1':'Roman trattoria · Nearby','rd1':'Great for traditional Roman cuisine: <strong>carbonara, amatriciana and supplì</strong>.','rtag1':'Nearby',
-    'rt2':'Traditional Roman cuisine','rd2':'In the heart of Trastevere, one of Rome\'s most charming neighbourhoods.',
-    'rt3':'Pizza · Roman cuisine','rd3':'Historic pizzeria in Trastevere. Excellent Roman-style pizza.',
+    'rt1':'Roman trattoria · Nearby','rd1':'Great for traditional Roman cuisine: <strong>carbonara, amatriciana and supplì</strong>. Booking recommended.','rtag1':'Nearby',
+    'rt2':'Traditional Roman cuisine','rd2':'In the heart of Trastevere, one of Rome\'s most charming neighbourhoods. Booking recommended.',
+    'rt3':'Pizza · Roman cuisine','rt5':'Traditional Roman cuisine','rd5':'Authentic traditional Roman cuisine. Booking recommended.','rtag5':'Roman','rd3':'Historic pizzeria in Trastevere. Excellent Roman-style pizza. Booking recommended.',
     'rt4':'Bar · Breakfast','rt4badge':'Bar · Breakfast','rd4':'Perfect for cappuccino, croissant and coffee. Ideal way to start your day.','rtag4':'Breakfast',
     'lbl-super':'🛒 Supermarket','txt-super':'Well-stocked supermarket in <strong>Piazza Alessandria</strong> — very close to home!',
     'ph-mov-eye':'Transport & Emergencies','ph-mov-title':'Getting around',
-    'mv0t':'From Fiumicino Airport','mv0d':'On exit you\'ll find the <strong>official white taxis</strong>. Fixed fare ~<strong>50–60€</strong> to the city centre, Via Messina 25.<br><br><strong>🚆 Leonardo Express</strong> — Direct train to Roma Termini.<br>~<strong>32 min</strong> · Every 15 min · <strong>€14</strong> per person.','mv00t':'From Roma Termini','mv00d':'From Termini station you can take an <strong>urban bus</strong> to Porta Pia.<br><br>Possible lines:<br>🚌 Bus <strong>90</strong> · Bus <strong>66</strong> · Bus <strong>82</strong>','mv1t':'Metro','mv1d':'Nearest stop: <strong>Castro Pretorio</strong> (Line B). Reaches the Colosseum and connects to Line A at Termini.','mv2t':'Bus from Porta Pia','mv2d':'Porta Pia is <strong>4 min walk</strong> from home. Lines: <strong>60, 62, 82, 85, 90, 492</strong> towards the centre and Trastevere.','mv3t':'Tickets','mv3d':'Single ticket <strong>~€1.50</strong>, valid 100 min. Buy at kiosks or tobacconists.','mv4t':'Taxi & Apps','mv4d':'Taxi Roma: <strong>06 5551</strong><br>Apps: <strong>itTaxi</strong> or <strong>FREE NOW</strong>.',
+    'mv0t':'From Fiumicino Airport','mv0d':'On exit you\'ll find the <strong>official white taxis</strong>. Fixed fare ~<strong>50–60€</strong> to the city centre, Via Messina 25.<br><br><strong>🚆 Leonardo Express</strong> — Direct train to Roma Termini.<br>~<strong>32 min</strong> · Every 15 min · <strong>€14</strong> per person.','mv00t':'From Roma Termini','mv00d':'From Termini station you can take an <strong>urban bus</strong> to Porta Pia.<br><br>Possible lines:<br>🚌 Bus <strong>90</strong> · Bus <strong>66</strong> · Bus <strong>82</strong><br><br>🚶 On foot ~<strong>20 minutes</strong>','mv1t':'Metro','mv1d':'Nearest stop: <strong>Castro Pretorio</strong> (Line B), <strong>800 metres</strong> from home.','mv2t':'Bus from Porta Pia','mv2d':'Porta Pia is <strong>4 min walk</strong> from home. Lines: <strong>60, 62, 82, 85, 90, 492</strong> towards the centre and Trastevere.','mv3t':'Tickets','mv3d':'Single ticket <strong>~€1.50</strong>, valid 100 min. Buy at kiosks or tobacconists.','mv4t':'Taxi & Apps','mv4d':'Taxi Roma: <strong>06 5551</strong><br>Apps: <strong>itTaxi</strong> or <strong>FREE NOW</strong>.',
     'lbl-sos':'🆘 Emergency numbers','sos1n':'Emergency Room','sos1d':'Policlinico Umberto I — nearest hospital','sos2n':'Carabinieri','sos2d':'Police — emergencies','sos3n':'Fire Brigade','sos3d':'Fire, flooding, structural emergencies',
     'cb2-lbl':'Second contact','cb2-btn':'Call','cb2-name':'Serena','cb3-lbl':'Your hosts','cb3-btn':'Call',
     'lbl-checkout':'👋 Check-out','st1t':'Pack your bags','st1d':'Check wardrobes, bathroom, balcony and kitchen before leaving.','st2t':'Waste','st2d':'Take rubbish to the bins on the street before you leave.','st3t':'Windows & lights','st3d':'Close windows, turn off lights and air conditioning.','st4t':'Keys','st4d':'Instructions for returning keys will be sent via <strong>WhatsApp or Airbnb</strong>.',
     'bye-title':'Enjoy your stay in Rome!','bye-text':'We hope your stay will be full of unforgettable discoveries.<br>— Andrea & Serena ❤️',
     'nav-lbl-home':'Home','nav-lbl-sog':'Stay','nav-lbl-luo':'Places','nav-lbl-man':'Eat','nav-lbl-mov':'Around',
     's-checkin-lbl':'Check-in','s-checkout-lbl':'Check-out','s-maps-lbl':'Navigate',
-    'wc-text':'Welcome to your home in Rome! 🌟 We are Andrea and Serena, and we are so happy to have you here. We hope your stay will be comfortable, relaxing and full of unforgettable discoveries. This guide is here to help you discover the apartment, available services and our best local tips. Don\'t hesitate to contact us! 🏛🍝'
+    'wc-text':'Welcome to your home in Rome! ☀️<br><br>We are Andrea and Serena and we are so happy to have you here. We hope your stay will be comfortable, relaxing and full of unforgettable discoveries.<br><br>This guide is here to help you discover the apartment and offer you the best local tips. If you have any questions, don\'t hesitate to contact us! 🏛🍝'
   }
 };
 
@@ -696,6 +705,9 @@ function openGuide(apt,lang){
   document.getElementById('max-ospiti').textContent=lang==='en'?d.ospiti_en:d.ospiti_it;
   document.getElementById('camera-desc').textContent=lang==='en'?d.camera_en:d.camera_it;
   document.getElementById('maps-reach-btn').href=d.maps;
+  // Lavastoviglie solo apt2
+  const dwTag=document.getElementById('tag-dw');
+  if(dwTag) dwTag.style.display=apt==='apt2'?'inline-block':'none';
   // WiFi password per apt
   const pwdRow=document.getElementById('wifi-pwd-row');
   const pwdEl=document.getElementById('wifi-pwd');
